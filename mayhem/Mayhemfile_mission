@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: mission
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mission/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_mission
+    libfuzzer: true
+    timeout: 10

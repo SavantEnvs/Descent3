@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: sound
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/sound/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sound
+    libfuzzer: true
+    timeout: 10

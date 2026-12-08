@@ -1,0 +1,6 @@
+project: savantenvs/Descent3
+target: osf
+cmds:
+  - cmd: /mayhem/fuzz_osf
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,22 @@
+NAME Fuzz Mission
+AUTHOR Mayhem
+EMAIL nobody@example.invalid
+URL http://example.invalid/mission.zip
+MULTI no
+HOG fuzz.hog
+NUMLEVELS 2
+DESCRIPTION A two-level mission
+ second description line
+LEVEL 1
+MINE level1.d3l
+BRIEFING level1.brf
+INTROMOVIE level1.mve
+SCORE level1.omf
+PROGRESS l1load.ogf
+BRANCH 2
+SECRET 2
+LEVEL 2
+MINE level2.d3l
+HOG level2.hog
+ENDMOVIE end.mve
+ENDMISSION

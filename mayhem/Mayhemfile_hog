@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: hog
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hog/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_hog
+    libfuzzer: true
+    timeout: 10

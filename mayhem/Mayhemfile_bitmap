@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: bitmap
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/bitmap/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_bitmap
+    libfuzzer: true
+    timeout: 10

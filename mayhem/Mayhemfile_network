@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: network
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/network/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_network
+    libfuzzer: true
+    timeout: 10

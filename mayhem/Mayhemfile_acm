@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: acm
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/acm/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_acm
+    libfuzzer: true
+    timeout: 10

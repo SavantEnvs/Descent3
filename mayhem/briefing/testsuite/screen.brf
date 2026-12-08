@@ -1,0 +1,14 @@
+$title "Pyro-GL Briefing"
+$sound "Briefing.wav" once play
+$screen 0 layout "briefing.scr" desc "first" start
+$text sm_brief color 0,255,0 box 20,40,300,200 flash speed 1.5 id 1 show
+Welcome, pilot.
+Your mission: retake the mine.
+$endtext
+$bitmap "brief01.ogf" position 10,10 show
+$movie "intro.mve" position 0,0 looping show
+$endscreen
+$screen 1 layout "briefing.scr" start
+$static 0.5
+$glitch 0.25
+$endscreen

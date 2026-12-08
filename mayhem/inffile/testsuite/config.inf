@@ -1,0 +1,10 @@
+[fuzz]
+// comment
+name "My Server"
+port 2092
+set a=1
+theme {
+ region 1
+ song "x.osf"
+ loop 3
+}

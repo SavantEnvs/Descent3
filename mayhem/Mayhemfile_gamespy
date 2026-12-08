@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: gamespy
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/gamespy/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gamespy
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/Descent3
+target: briefing
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/briefing/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_briefing
+    libfuzzer: true
+    timeout: 10
